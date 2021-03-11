@@ -1,4 +1,5 @@
-Welcome to the @rySubRipper wiki!
+<h1>Welcome to the @rySubRipper wiki!</h1>
+<h2>An OCR application for ripping hardcoded subtitles and saving them as .srt</h2>
 
 For several years I tried to find on the net the subtitles for some rare tv shows that came with hardcoded 
 subtitles in their original language.
