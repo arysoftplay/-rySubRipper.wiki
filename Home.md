@@ -26,4 +26,4 @@ impact on the ripping time and the manual work. You can have scenes where the ma
 several minutes and scenes where you have to interact every second. Ripping a 20-minute episode can take a 
 few working hours. 
 
-Please refer to the @rySubRipper_Doc.pdf available on the repository.
+Please refer to the [@rySubRipper_Doc.pdf](https://github.com/arysoftplay/-rySubRipper/blob/main/%40rySubRipper_Doc.pdf) available on the repository.
