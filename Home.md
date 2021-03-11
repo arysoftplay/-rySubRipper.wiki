@@ -1,4 +1,4 @@
-Welcome to the -rySubRipper wiki!
+Welcome to the @rySubRipper wiki!
 
 For several years I tried to find on the net the subtitles for some rare tv shows that came with hardcoded 
 subtitles in their original language.
@@ -24,3 +24,5 @@ The quality of the video and the contrast between the subtitles and the backgrou
 impact on the ripping time and the manual work. You can have scenes where the machine turns alone for 
 several minutes and scenes where you have to interact every second. Ripping a 20-minute episode can take a 
 few working hours. 
+
+Please refer to the @rySubRipper_Doc.pdf available on the repository.
